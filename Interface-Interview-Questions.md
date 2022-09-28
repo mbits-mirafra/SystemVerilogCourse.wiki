@@ -17,14 +17,6 @@ Asynchronous Reset
 
 In asynchronous reset sampling is  done by independent of clk. When reset is enabled ,it will be effective immediately within the same the clock edges.  
 
-     module asynchronous_reset (input logic clk, rst, in1, output logic out1);  
-     always @(posedge clk or posedge rst)  
-     if(rst) out1 <= 1'b0;  
-     else out1 <= in1;
-     endmodule    
-
-In asynchronous whenever there is a posedge of clock or posedge of reset happens, then  out1 will be changed.  
-
 ![image](https://user-images.githubusercontent.com/110484152/192695050-b55d72c7-d71c-423e-8cca-aab9433be1f7.png)  
 
                                              Fig 1: Design example   
