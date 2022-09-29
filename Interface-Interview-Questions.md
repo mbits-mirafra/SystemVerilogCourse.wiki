@@ -72,6 +72,8 @@ So we can avoid the race condition in verilog.
 
 **Code Snippet:**
 
+interface.sv file:
+
     // interface defination for and gate
       interface and_intr;
       //input and output signals declaration for design
@@ -83,7 +85,38 @@ So we can avoid the race condition in verilog.
         modport TB_MP(output p,output q,input r);
      endinterface : and_intr
 
+tb.sv file:
+
+   // testbench file for and gate design
+   // module defination for testbench with interface instanciation
+      module tb(and_intr inf);
+  
+       initial
+        begin
+         $display("// and gate output using modports\n");
+         repeat(5)
+           begin
+             inf.TB_MP.p = $random;
+             #1;
+             inf.TB_MP.q = $random;
+             #1;
+             $display("input_p=%b\t input_q=%b\t output_r=%b",inf.TB_MP.p,inf.TB_MP.q,inf.TB_MP.r);
+           end
+        end
+      endmodule : tb
+
+design.sv file:
+
+    // and gate design file
+    // module defination for and gate with interface instanciation
+       module and_gate(and_intr inf);
+    // assign the output using continuous assignment
+          assign inf.DUT_MP.r = (inf.DUT_MP.p) & (inf.DUT_MP.q);
+       endmodule : and_gate
+
 **Output:**
+
+when the input signal 'p' is not there in the DUT_MP(design modport) but that signal is called in testbench to generate the output at that time it will give an error which is shown in below snapshot.
 
 ![access_restricting_modports](https://user-images.githubusercontent.com/110448056/193022636-f48a0246-1d66-4741-b3a6-130f6e02eac0.png)
 
