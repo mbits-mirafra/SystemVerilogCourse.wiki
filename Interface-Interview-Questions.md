@@ -26,8 +26,43 @@ Here, in this example there are three signals a,b and c. 'a' is continuous signa
 
 **Note:** `In Modport, the design can handled with asynchronous reset.` The asynchronous reset will be happen at any time.  
 
-What is  synchronous and asynchronous  reset?  
+3.What is  synchronous and asynchronous  reset?      
 
+Synchronous reset means reset is sampled with respect to clock. In other words, when reset is enabled, it will not be effective till the next active clock edge.  
+
+module synchronous_reset_test (input logic clk, reset, in1, output logic out1)  
+always @(posedge clk)  
+if(reset) out1 <= 1'b0;  
+else out1 <= in1;  
+endmodule  
+
+The out1 will be changed only with the posedge of clk. To get the effect of reset, reset should be wide enough to be captured by the next posedge of clk.  
+
+![image](https://user-images.githubusercontent.com/110484152/192996653-a09a4755-a5c5-4b47-aeda-97d2156185a1.png)  
+
+                                                   Fig 2: Synchronous Reset  
+
+Asynchronous Reset  
+
+In asynchronous reset, reset is sampled independent of clk. That means, when reset is enabled it will be effective immediately and will not check or wait for the clock edges.  
+
+module asynchronous_reset (input logic clk, reset, in1, output logic out1);  
+always @(posedge clk or posedge reset)  
+if(reset) out1 <= 1'b0;  
+else out1 <= in1;  
+endmodule  
+
+![image](https://user-images.githubusercontent.com/110484152/192997263-68f7de6a-da15-4deb-a429-86597ebc3e43.png)  
+
+                                                      Fig 3: Asynchronous Reset     
+
+4.What is the usage of blocking and non blocking assignments in sampling and driving signals?  
+
+The blocking assignment (=) used for sampling signals in active region.  
+The non blocking assignment (<=)used for driving signals in active-NBA region.  
+So we can avoid the race condition in verilog.  
+
+5.
 
 
 
