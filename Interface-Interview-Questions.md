@@ -9,7 +9,9 @@ Synchronous reset  is sampled  only with respect to clock event. When reset is e
      output a,b;
      input y;
 
-**Note:** `The clocking block is only designed to handle synchronous reset` - it should  happen only be based on clock event. Reset in clocking block  should be handled elsewhere. If the clocking block outputs are variables, you can procedurally assign them outside of a clocking block on a reset.    
+**Note:** `The clocking block is only designed to handle synchronous reset` - it should  happen only be based on clock event. Reset in clocking block  should be handled elsewhere. If the clocking block outputs are variables, you can procedurally assign them outside of a clocking block on a reset.   
+
+---   
 
 2. How does the modport handle asynchronous reset?
 
@@ -25,6 +27,8 @@ Here, in this example there are three signals a,b and c. 'a' is continuous signa
 `modport TB_MP(TB_CB , output a);` 
 
 **Note:** `In Modport, the design can handled with asynchronous reset.` The asynchronous reset will be happen at any time.  
+
+---
 
 3.What is  synchronous and asynchronous  reset?      
 
@@ -56,15 +60,13 @@ endmodule
 
                                                       Fig 3: Asynchronous Reset     
 
+---
+
 4.What is the usage of blocking and non blocking assignments in sampling and driving signals?  
 
 The blocking assignment (=) used for sampling signals in active region.  
 The non blocking assignment (<=)used for driving signals in active-NBA region.  
 So we can avoid the race condition in verilog.  
-
-5. 
-
-
 
 ---
 
