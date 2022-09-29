@@ -70,7 +70,7 @@ So we can avoid the race condition in verilog.
 
 ---
 
-**1. Access restriction of signals using modport:**
+5. Access restriction of signals using modport
 
 **Code Snippet:**
 
