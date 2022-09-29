@@ -62,7 +62,33 @@ The blocking assignment (=) used for sampling signals in active region.
 The non blocking assignment (<=)used for driving signals in active-NBA region.  
 So we can avoid the race condition in verilog.  
 
-5.
+5. 
+
+
+
+---
+
+**1. Access restriction of signals using modport:**
+
+**Code Snippet:**
+
+    // interface defination for and gate
+      interface and_intr;
+      //input and output signals declaration for design
+        logic p,q;
+        logic r;
+      // modport declaration for design file
+        modport DUT_MP(input q,output r);
+      // modport declaration for testbench file
+        modport TB_MP(output p,output q,input r);
+     endinterface : and_intr
+
+**Output:**
+
+![access_restricting_modports](https://user-images.githubusercontent.com/110448056/193022636-f48a0246-1d66-4741-b3a6-130f6e02eac0.png)
+
+
+
 
 
 
