@@ -24,6 +24,10 @@ In asynchronous reset sampling is  done by independent of clk. When reset is ena
 Here, in this example there are three signals a,b and c. 'a' is continuous signal and asynchronous. 'b' and 'c' are synchronous signals. Using modport we can change the asynchronous signal 'a' to synchronous signal.  
 `modport TB_MP(TB_CB , output a);` 
 
-**Note:** `In Modport, the design can handled with asynchronous reset.` The asynchronous reset will be happen at any time.
+**Note:** `In Modport, the design can handled with asynchronous reset.` The asynchronous reset will be happen at any time.  
+
+What is  synchronous and asynchronous  reset?  
+
+
 
 
