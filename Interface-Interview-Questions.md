@@ -123,6 +123,14 @@ when the input signal 'p' is not there in the DUT_MP(design modport) but that si
 ![access_restricting_modports](https://user-images.githubusercontent.com/110448056/193022636-f48a0246-1d66-4741-b3a6-130f6e02eac0.png)    
 
 
+**6. What happens if we assign value to output in test module, while doing interface?**
+
+solution: We get a warning as one of the assignment is implicit , but we'll get proper output.
+
+![int_error](https://user-images.githubusercontent.com/110443214/193393322-c442f04f-0b4d-4a57-80b7-1b9b9d0d4920.png)
+
+**Lab link:** https://github.com/muneeb-mbytes/SystemVerilog_Course/tree/b7_team_kachori/interface/interface_error/interface_example
+
 
 
 
