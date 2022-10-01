@@ -1,5 +1,6 @@
-1. How does the clocking block handles synchronous reset?
+**1. How does the clocking block handles synchronous reset?**
 
+Solution:  
 
 Synchronous reset  is sampled  only with respect to clock event. When reset is enabled, it will be effective only after next active clock edge.    
 
@@ -13,7 +14,9 @@ Synchronous reset  is sampled  only with respect to clock event. When reset is e
 
 ---   
 
-2. How does the modport handle asynchronous reset?
+**2. How does the modport handle asynchronous reset?**
+
+Solution:  
 
 Asynchronous Reset  
 
@@ -30,7 +33,9 @@ Here, in this example there are three signals a,b and c. 'a' is continuous signa
 
 ---
 
-3.What is  synchronous and asynchronous  reset?      
+**3.What is  synchronous and asynchronous  reset?**      
+
+Solution: 
 
 Synchronous reset means reset is sampled with respect to clock. In other words, when reset is enabled, it will not be effective till the next active clock edge.  
 
@@ -62,7 +67,9 @@ endmodule
 
 ---
 
-4.What is the usage of blocking and non blocking assignments in sampling and driving signals?  
+**4.What is the usage of blocking and non blocking assignments in sampling and driving signals?**   
+
+Solution: 
 
 The blocking assignment (=) used for sampling signals in active region.  
 The non blocking assignment (<=)used for driving signals in active-NBA region.  
@@ -70,7 +77,9 @@ So we can avoid the race condition in verilog.
 
 ---
 
-5. Access restriction of signals using modport
+**5. Access restriction of signals using modport**
+
+Solution:
 
 **Code Snippet:**
 
@@ -127,7 +136,8 @@ when the input signal 'p' is not there in the DUT_MP(design modport) but that si
 
 solution: We get a warning as one of the assignment is implicit , but we'll get proper output.
 
-![int_error](https://user-images.githubusercontent.com/110443214/193393322-c442f04f-0b4d-4a57-80b7-1b9b9d0d4920.png)
+![inter_error](https://user-images.githubusercontent.com/110443214/193393454-5b2a0429-3c8f-434c-8777-86e183924d50.png)
+
 
 **Lab link:** https://github.com/muneeb-mbytes/SystemVerilog_Course/tree/b7_team_kachori/interface/interface_error/interface_example
 
