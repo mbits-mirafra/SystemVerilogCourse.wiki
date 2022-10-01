@@ -131,6 +131,7 @@ when the input signal 'p' is not there in the DUT_MP(design modport) but that si
 
 ![access_restricting_modports](https://user-images.githubusercontent.com/110448056/193022636-f48a0246-1d66-4741-b3a6-130f6e02eac0.png)    
 
+---
 
 **6. What happens if we assign value to output in test module, while doing interface?**
 
