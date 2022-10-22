@@ -1,0 +1,8 @@
+[01. Data Types](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/01.Data-Types#data-types)  
+               * [4-state](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/01.Data-Types#4-state-data-type-cheat-sheet)   
+  * [2-state](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/01.Data-Types#2-state-data-type-cheat-sheet)   
+  * [Arrays](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/02.Array)    
+  * [Strings](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/01.Data-Types#string)   
+  * [Structures and Union](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/03.Structure-and-Union)   
+  * [Enumerated](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/01.Data-Types#enum)   
+  * [User defined](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/04.User-defined)   
