@@ -145,4 +145,12 @@
 
 * [20.Misc Constructs](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/20.Misc-Constructs)
 
+* [Data type Interview questions](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Data-type-Interview-questions)
 
+* [Choosing an arrays](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Choosing-an-arrays)
+
+* [Control Flow Interview questions](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Control-Flow-Interview-questions)
+
+* [Processes Interview Questions](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Processes-InterviewQuestions)
+
+* [Interface Interview Questions](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Interface-Interview-Questions)
