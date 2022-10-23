@@ -1,4 +1,4 @@
-[01. Data Types](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/01.Data-Types#data-types)  
+* [01. Data Types](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/01.Data-Types#data-types)  
   * [4-state](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/01.Data-Types#4-state-data-type-cheat-sheet)   
   * [2-state](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/01.Data-Types#2-state-data-type-cheat-sheet)   
   * [Arrays](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/02.Array)    
@@ -6,3 +6,11 @@
   * [Structures and Union](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/03.Structure-and-Union)   
   * [Enumerated](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/01.Data-Types#enum)   
   * [User defined](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/04.User-defined)   
+
+* [02.Array](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/02.Array)
+  * [Packed Array](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/02.Array#1packed-arrays) 
+  * [Unpacked Array](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/02.Array#2unpacked-arrays) 
+  * [Dynamic Array](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/02.Array#3dynamic-arrays) 
+  * [Associative Array](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/02.Array#4associative-arrays)
+  * [Queue](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/02.Array#5queue) 
+  * [Array Manipulation Methods](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/02.Array#6array-manipulation-method) 
