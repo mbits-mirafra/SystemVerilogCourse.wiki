@@ -145,7 +145,7 @@
 
 * [20.Misc Constructs](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/20.Misc-Constructs) 
 
-* [Differences between macros and parameters](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Differences between macros and parameters)
+* [Differences between macros and parameters](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Differences-between-macros-and-parameters)
 
 * [Data type Interview questions](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Data-type-Interview-questions)
 
