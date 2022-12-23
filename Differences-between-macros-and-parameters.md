@@ -1,6 +1,4 @@
 
-# Differences between macros and parameters ?
-
 |**Macros**|**Parameters**|
 |------|----|
 |macros are replaceable|parameters are like variables |
