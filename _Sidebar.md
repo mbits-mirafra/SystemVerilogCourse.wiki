@@ -149,7 +149,7 @@
 
 * [Data type Interview questions](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Data-type-Interview-questions)
 
-* [Choosing an arrays](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Choosing-an-arrays)
+* [Choosing an arrays](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Choosing-an-array)
 
 * [Control Flow Interview questions](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/Control-Flow-Interview-questions)
 
