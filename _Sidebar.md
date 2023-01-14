@@ -68,7 +68,7 @@
   * [fork-join_none](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/11.Processes/#3fork-join_none)
   * [wait fork](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/11.Processes/#1wait-fork)
   * [disable fork](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/11.Processes/#2disable-fork)
-  * [Fine Grain Process Control](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/11.Fine-Grain-Process-Control)
+  * [Fine Grain Process Control](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/12.Fine-Grain-Process-Control)
 
 * [12.Fine Grain Process Control](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/12.Fine-Grain-Process-Control)
   * [self()](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/12.Fine-Grain-Process-Control#1self)
