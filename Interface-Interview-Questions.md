@@ -131,7 +131,7 @@ when the input signal 'p' is not there in the DUT_MP(design modport) but that si
 
 ![access_restricting_modports](https://user-images.githubusercontent.com/110448056/193022636-f48a0246-1d66-4741-b3a6-130f6e02eac0.png)
 
-**Lab link:-** https://github.com/muneeb-mbytes/SystemVerilog_Course/tree/b7_team_kachori/interface/interface_error/modport_error   
+**Lab link:-** https://github.com/muneeb-mbytes/SystemVerilog_Course/tree/production/interface/interface_error/modport_error   
 
 ---
 
@@ -142,7 +142,7 @@ solution: We get a warning as one of the assignment is implicit , but we'll get 
 ![inter_error](https://user-images.githubusercontent.com/110443214/193393454-5b2a0429-3c8f-434c-8777-86e183924d50.png)
 
 
-**Lab link:** https://github.com/muneeb-mbytes/SystemVerilog_Course/tree/b7_team_kachori/interface/interface_error/interface_example
+**Lab link:** https://github.com/muneeb-mbytes/SystemVerilog_Course/tree/production/interface/interface_error/interface_example
 
 
 
