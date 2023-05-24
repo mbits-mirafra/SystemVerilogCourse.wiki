@@ -2,7 +2,7 @@
 **1. How to call the task inside a function? giving example with code.**
 
 **Answer**: Normally a function can be called inside the task.    
-but calling the task inside the function is not illegal because task has delay elements and the function does not have any delay elements but there is an exceptional case for it, by using the fork and join_none  inside the function to call the task is possible.  
+but calling the task inside the function is illegal because task has delay elements and the function does not have any delay elements but there is an exceptional case for it, by using the fork and join_none  inside the function to call the task is possible.  
 
 Please refer to the below code for a better understanding.  
  
