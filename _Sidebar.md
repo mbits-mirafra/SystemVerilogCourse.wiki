@@ -37,6 +37,8 @@
   * [unique if](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/06.Control-Flow#4-unique-if)
   * [unique0 if](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/06.Control-Flow#5unique0if)
   * [priority if](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/06.Control-Flow#6priority-if)
+  * [case](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/06.Control-Flow#case)
+                    
 
 * [07.Functions](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/07.Functions)
   * [Calling a function with values as arguments](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/07.Functions#calling-a-function-with-values-as-arguments)   
