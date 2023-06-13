@@ -38,6 +38,10 @@
   * [unique0 if](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/06.Control-Flow#5unique0if)
   * [priority if](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/06.Control-Flow#6priority-if)
   * [case](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/06.Control-Flow#case)
+  * [break](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/06.Control-Flow#break)
+  * [continue](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/06.Control-Flow#continue)
+
+
                     
 
 * [07.Functions](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/07.Functions)
