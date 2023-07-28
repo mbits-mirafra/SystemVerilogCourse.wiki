@@ -15,6 +15,8 @@
         $fdisplay(fd,"c");
 
         dummy = $rewind(fd);
+
+         $fdisplay(fd,"abcde");
     
 
          //close the file
@@ -39,4 +41,8 @@
 
 
 
-![Screenshot from 2023-07-27 14-59-29](https://github.com/muneeb-mbytes/SystemVerilog_Course/assets/126483491/ac1d7bc4-818c-4b11-8750-95e7b99ad3ff)
+![Screenshot from 2023-07-28 12-41-14](https://github.com/muneeb-mbytes/SystemVerilog_Course/assets/126483491/2510ae13-2c2c-423c-99f3-15f110042fbc)
+
+
+![image](https://github.com/muneeb-mbytes/SystemVerilog_Course/assets/126483491/ac804795-39f9-4f22-b10b-615f350363bd)
+
