@@ -5,24 +5,28 @@
 but calling the task inside the function is illegal because task has delay elements and the function does not have any delay elements but there is an exceptional case for it, by using the fork and join_none  inside the function to call the task is possible.  
 
 Please refer to the below code for a better understanding.  
- 
-             module test;  
-             initial begin  
-             void'(function_sum);  
-             end  
-   
-             function function_sum;    
-             $display($time, "\t function");   
-             fork 
-             task_sum;
-             join_none
-             endfunction  
 
-             task task_sum;    
-             # 5 $display($time,"\t task");   
-             endtask  
+``` 
+module test;
+initial begin
+  void'(function_name);
+end
 
-             endmodule  
+function function_name;
+  $display($time, "\t I'm in function");
+  fork
+    $display("\t calling task inside a function");
+    task_name;
+  join_none
+endfunction
+
+task task_name;
+  #5 $display($time,"\t Now I'm in task");
+endtask
+
+endmodule
+
+ ```
 
  The below figure shows the output of calling a task inside a function.    
 ![Untitled Diagram drawio (9)](https://user-images.githubusercontent.com/106074838/188474636-7609f629-5713-46ff-bfbd-c9753fd06b99.png)  
