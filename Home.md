@@ -6,7 +6,7 @@ Welcome to the SystemVerilog_Course wiki!
 |2.|[Array](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/02.Array)|
 |3.|[Structure and Union](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/03.Structure-and-Union)|
 |4.|[User defined](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/04.User-defined)|
-|5.|[operators](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/05.operators)|
+|5.|[Operators](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/05.operators)|
 |6.|[Control Flow](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/06.Control-Flow)|
 |7.|[Function](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/07.Functions)|
 |8.|[Task](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/08.Tasks)|
