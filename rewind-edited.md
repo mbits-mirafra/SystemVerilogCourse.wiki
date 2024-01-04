@@ -41,8 +41,8 @@
 
 
 
-![Screenshot from 2023-07-28 12-41-14](https://github.com/mbits-mirafra/SystemVerilog_Course/assets/126483491/2510ae13-2c2c-423c-99f3-15f110042fbc)
+![Screenshot from 2023-07-28 12-41-14](https://github.com/mbits-mirafra/SystemVerilogCourse/assets/126483491/2510ae13-2c2c-423c-99f3-15f110042fbc)
 
 
-![image](https://github.com/mbits-mirafra/SystemVerilog_Course/assets/126483491/ac804795-39f9-4f22-b10b-615f350363bd)
+![image](https://github.com/mbits-mirafra/SystemVerilogCourse/assets/126483491/ac804795-39f9-4f22-b10b-615f350363bd)
 
