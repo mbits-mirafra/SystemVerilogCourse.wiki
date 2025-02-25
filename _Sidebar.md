@@ -73,6 +73,9 @@
   * [forever](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/09.Loops#6forever)
 
 * [10.Scheduler schematics](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/10.Scheduler-schematics)
+  * [Event](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/10.Scheduler-schematics#events)  
+  * [Scheduler schematic](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/10.Scheduler-schematics#event-regions-in-system-verilog) 
+  * [Blocking-Non Blocking](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/10.Scheduler-schematics#blocking-and-non-blocking-statement) 
 
 * [11.Processes](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/11.Processes)
   * [fork-join](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/11.Processes/#1fork-join)
