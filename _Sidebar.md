@@ -131,7 +131,7 @@
   * [object](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/15.Classes-and-oops#class-object-)
   * [this keyword](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/15.Classes-and-oops#this-keyword)
   * [super keyword](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/15.Classes-and-oops#super-keyword)
-  * [Scope resolution and extern keyword](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/15.Classes-and-oops#extern-keyword)
+  * [Scope resolution and extern keyword](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/15.Classes-and-oops#scope-resolution-and-extern-keyword)
   * [Chaining Constructs](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/15.Classes-and-oops#chaining-constructs)
   * [Constant class properties](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/15.Classes-and-oops#constant-class-properties)
   * [copying objects](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/15.Classes-and-oops#copying-objects)
