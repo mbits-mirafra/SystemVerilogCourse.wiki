@@ -57,6 +57,7 @@ code:
           end
         end
       endmodule 
+``` 
 
 OUTPUT:  
 
@@ -232,12 +233,13 @@ code:
 ```
 OUTPUT:  
 
+```systemverilog
      run -all  
      The id is =  {{4275:25} {4278:12} }  
      The name is =  {"Dilip":12}   
      The value is =  {50000:25}   
      exit  
-
+``` 
 ---
 
 **3) Associative array over dynamic array and fixed array:**
@@ -245,29 +247,28 @@ OUTPUT:
 * We can delete the particular index element in Associative array by using **function void delete(input index);** but in dynamic and fixed type we can't use **function void delete(input index);** to delete the particular index.  
 
 code:
-
+```systemverilog
     module associative;
-    int id[int];
-    int name[string];
-    int value[int];
-    initial
-    begin
+      int id[int];
+      int name[string];
+      int value[int];
+      initial begin
       
-      id = '{4275:25, 4278:12};
-      name = '{"Dilip":12};
-      value = '{50000:25};
-      $display("The id is =  {%0p}", id);
-      $display("The name is =  %0p", name);
-      $display("The value is =  %0p", value);
-      $display("The size of the id is=%0d", id.size());
-      id.delete(4278);
-      $display("The size of 'id' after deleting = %0d", id.size());
-      $display("The id is = {%0p}", id);
-     end
+        id = '{4275:25, 4278:12};
+        name = '{"Dilip":12};
+        value = '{50000:25};
+        $display("The id is =  {%0p}", id);
+        $display("The name is =  %0p", name);
+        $display("The value is =  %0p", value);
+        $display("The size of the id is=%0d", id.size());
+        id.delete(4278);
+        $display("The size of 'id' after deleting = %0d", id.size());
+        $display("The id is = {%0p}", id);
+      end
     endmodule 
-
+```
 OUTPUT:   
-
+```systemverilog
      run -all  
      The id is =  {{4275:25} {4278:12} }  
      The name is =  {"Dilip":12}   
@@ -276,7 +277,7 @@ OUTPUT:
      The size of 'id' after deleting = 1  
      The id is = {{4275:25} }  
      exit  
-
+```
 * The Associative array is memory friendly we can store the value of the array in any memory location.
 
 ---
@@ -291,29 +292,28 @@ OUTPUT:
 * The pop as two methods **function pop_front(); & function pop_back();**
 
 code:   
-
-    `module queue_data_type;
-     string queue1[$];
-    initial 
-     begin
-     queue1 = {"manipal", "banglaore", "udupi"};
-      $display("\nRemove the array element at first index position of queue1:%p",queue1.pop_front());
-      $display("\n After removing the 'manipal' from queue1 is :%p", queue1);
-      $display("\nRemove the array element at last index position of queue1: %p", queue1.pop_back());
-      $display("\n After removing the 'udupi' from queue1 is :%p", queue1);
-      queue1.push_front("Yelahanka");
-      $display("\ninsert the array element at first index position of queue1:output");
-      $display("\n queue1: %p", queue1);
-      queue1.push_back("udupi");
-       $display("\ninsert the array element at last index position of queue1: ouptut");
-       $display("\n queue1 : %p", queue1);
-    end 
-  endmodule
-  
+```systemverilog
+     module queue_data_type;
+       string queue1[$];
+       initial begin
+         queue1 = {"manipal", "banglaore", "udupi"};
+         $display("\nRemove the array element at first index position of queue1:%p",queue1.pop_front());
+         $display("\n After removing the 'manipal' from queue1 is :%p", queue1);
+         $display("\nRemove the array element at last index position of queue1: %p", queue1.pop_back());
+         $display("\n After removing the 'udupi' from queue1 is :%p", queue1);
+         queue1.push_front("Yelahanka");
+         $display("\ninsert the array element at first index position of queue1:output");
+         $display("\n queue1: %p", queue1);
+         queue1.push_back("udupi");
+         $display("\ninsert the array element at last index position of queue1: ouptut");
+         $display("\n queue1 : %p", queue1);
+       end 
+     endmodule
+  ```
 
 OUTPUT:
-
-    `run -all  
+```systemverilog
+     run -all  
      // Remove the array element at first index position of queue1:"manipal"  
 
      // After removing the 'manipal' from queue1 is :'{"banglaore", "udupi"}  
@@ -330,7 +330,7 @@ OUTPUT:
 
     // queue1 : '{"Yelahanka", "banglaore", "udupi"}  
     exit
-
+```
 ------
   
 **2) Advantages of Queue over Dynamic & Associative Array:**
@@ -338,21 +338,21 @@ OUTPUT:
 * In queue we can insert the element at any index position using the method **function insert(index , queue_element);**. So we can say inserting is easy. Thus the queue length increases and shrinks even if we remove or add elements from the middle, but in dynamic and associative array we can't insert the element in the array.  
 
 code:
-
-     `module queue_data_type;
-      string queue1[$];
-      int queue2[$];
-     initial 
-     begin
-     queue1 = {"banglaore", "udupi"};
-       queue1.insert(0, "manipal");
-      $display("Insert the array element at 0 index position of queue1: {%0p}", queue1);
-     end 
-    endmodule
-
+```systemverilog
+     module queue_data_type;
+       string queue1[$];
+       int queue2[$];
+       initial begin
+         queue1 = {"banglaore", "udupi"};
+         queue1.insert(0, "manipal");
+         $display("Insert the array element at 0 index position of queue1: {%0p}", queue1);
+       end 
+     endmodule
+```
 OUTPUT:
-
-      `run -all      
+```systemverilog
+      run -all      
       // Insert the array element at 0 index position of queue1: {{manipal} {banglaore} {udupi}}  
       exit  
+```
 ---
