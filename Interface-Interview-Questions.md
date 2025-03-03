@@ -3,13 +3,13 @@
 Solution:  
 
 Synchronous reset  is sampled  only with respect to clock event. When reset is enabled, it will be effective only after next active clock edge.    
-
+```systemverilog
      clockingblock  TB_CB @(posedge clk)   
      default input #1step output #0;   
-     input rst;
-     output a,b;
-     input y;
-
+       input rst;
+       output a,b;
+       input y;
+``` 
 **Note:** `The clocking block is only designed to handle synchronous reset` - it should  happen only be based on clock event. Reset in clocking block  should be handled elsewhere. If the clocking block outputs are variables, you can procedurally assign them outside of a clocking block on a reset.   
 
 ---   
@@ -38,12 +38,14 @@ Here, in this example there are three signals a,b and c. 'a' is continuous signa
 Solution: 
 
 Synchronous reset means reset is sampled with respect to clock. In other words, when reset is enabled, it will not be effective till the next active clock edge.  
-
-module synchronous_reset_test (input logic clk, reset, in1, output logic out1)  
-always @(posedge clk)  
-if(reset) out1 <= 1'b0;  
-else out1 <= in1;  
-endmodule  
+```systemverilog
+  module synchronous_reset_test (input logic clk, reset, in1, output logic out1)  
+    always @(posedge clk)  
+    if(reset) 
+      out1 <= 1'b0;  
+    else out1 <= in1;   
+  endmodule 
+``` 
 
 The out1 will be changed only with the posedge of clk. To get the effect of reset, reset should be wide enough to be captured by the next posedge of clk.  
 
@@ -54,13 +56,15 @@ The out1 will be changed only with the posedge of clk. To get the effect of rese
 Asynchronous Reset  
 
 In asynchronous reset, reset is sampled independent of clk. That means, when reset is enabled it will be effective immediately and will not check or wait for the clock edges.  
-
+```systemverilog
 module asynchronous_reset (input logic clk, reset, in1, output logic out1);  
-always @(posedge clk or posedge reset)  
-if(reset) out1 <= 1'b0;  
-else out1 <= in1;  
+  always @(posedge clk or posedge reset)  
+  if(reset) 
+    out1 <= 1'b0;  
+  else 
+    out1 <= in1;  
 endmodule  
-
+```
 ![image](https://user-images.githubusercontent.com/110484152/192997263-68f7de6a-da15-4deb-a429-86597ebc3e43.png)  
 
                                                       Fig 3: Asynchronous Reset     
@@ -84,7 +88,7 @@ Solution:
 **Code Snippet:**
 
 interface.sv file:
-
+```systemverilog
     // interface defination for and gate
       interface and_intr;
       //input and output signals declaration for design
@@ -95,35 +99,36 @@ interface.sv file:
       // modport declaration for testbench file
         modport TB_MP(output p,output q,input r);
      endinterface : and_intr
+``` 
 
 tb.sv file:
-
+```systemverilog
    // testbench file for and gate design
    // module defination for testbench with interface instanciation
       module tb(and_intr inf);
   
-       initial
-        begin
-         $display("// and gate output using modports\n");
-         repeat(5)
-           begin
-             inf.TB_MP.p = $random;
-             #1;
-             inf.TB_MP.q = $random;
-             #1;
-             $display("input_p=%b\t input_q=%b\t output_r=%b",inf.TB_MP.p,inf.TB_MP.q,inf.TB_MP.r);
-           end
-        end
+        initial begin
+          $display("// and gate output using modports\n");
+            repeat(5) begin
+              inf.TB_MP.p = $random;
+              #1;
+              inf.TB_MP.q = $random;
+              #1;
+              $display("input_p=%b\t input_q=%b\t output_r=%b",inf.TB_MP.p,inf.TB_MP.q,inf.TB_MP.r);
+            end
+          end
       endmodule : tb
-
+```
 design.sv file:
 
+```systemverilog
     // and gate design file
     // module defination for and gate with interface instanciation
        module and_gate(and_intr inf);
-    // assign the output using continuous assignment
+          //assign the output using continuous assignment
           assign inf.DUT_MP.r = (inf.DUT_MP.p) & (inf.DUT_MP.q);
        endmodule : and_gate
+``` 
 
 **Output:**
 
