@@ -107,7 +107,7 @@ In the above code, we declared bit as 11xz11x1, here bit is 2 state, so x and z 
 
 **Answer:**   
 code: 
-
+```systemverilog
       module data_type_byte;   
          // declare byte unsigned type 8 bit variable 
          byte unsigned data = 8'b11101001;
@@ -117,12 +117,12 @@ code:
            $display("Value of byte unsigned data in decimal = %0d\n",data);
          end
       endmodule: data_type_byte
-
+```
 
 output :   
-
+```systemverilog
       Value of byte unsigned data in binary = 11101001
       Value of byte unsigned data in decimal = 233
-
+```
 
 In the above code, we declared byte as 11101001. Since it is unsigned byte it gives 233 in decimal format.
