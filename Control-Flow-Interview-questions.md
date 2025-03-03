@@ -177,18 +177,20 @@ endmodule
 In the above code, i value is initially 1 and we assign i value to j with pre-incrementing (++i).   
 
 * post increment code  
+```systemverilog
+module post_pre;
+  int i = 1;
+  int j;
 
-                module post_pre;  
-                int i=1;  
-                int j;  
-                initial begin  
-                $display("\t the value of i is %0d",i);  
-                $display("\t the value of j is %0d",j);  
-                $display("\t assigning i value to j");  
-                j=i++;  
-                $display("\t after post-increment the value j is %0d",j);  
-                end    
-                endmodule  
+  initial begin
+    $display("\t the value of i is %0d", i);
+    $display("\t the value of j is %0d", j);
+    $display("\t assigning i value to j");
+    j = i++;
+    $display("\t after post-increment the value j is %0d", j);
+  end
+endmodule
+```
 In the above code, i value is initially 1 and we assign i value to j with post-incrementing (i++); 
  
 The below figure shows the output of both pre-increment and post-increment 
@@ -207,17 +209,20 @@ The below figure shows the output of both pre-increment and post-increment
 
 for a better understanding look at the below code  
 
-          module repeat_break;  
-          int b;  
-          initial begin  
-          repeat(5) begin   
-          $display("\tVlaue of b=%0d",b);  
-          b++;  
-          if(b==3)  
-          break;  
-          end 
-          end    
-          endmodule 
+```systemverilog
+module repeat_break;
+  int b;
+
+  initial begin
+    repeat (5) begin
+      $display("\tValue of b = %0d", b);
+      b++;
+      if (b == 3)
+        break;
+    end
+  end
+endmodule
+```
 
 
 In the above code is repeat loop with a break keyword, we are declaring the repeat loop it will be executed 5 times but using the break keyword to terminate the loop in a 3rd iteration and comes out of the repeat loop completely.
