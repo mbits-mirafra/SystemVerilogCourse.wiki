@@ -37,7 +37,9 @@ https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Choosing-an-array
 
 **Answer:**
 A dynamic array needs memory allocation using new[] to hold elements. Here is an example with an integer array that grows from an initial size of 100 elements to 200 elements.
-   
+ // Declare the dynamic array.
+```systemverilog
+  
     // Declare the dynamic array.
     integer addr[]; 
     // Create a 100-element array.
@@ -45,7 +47,7 @@ A dynamic array needs memory allocation using new[] to hold elements. Here is an
     ………
     // Double the array size, preserving previous values.
     addr = new[200](addr);
-
+```
 **7.Difference between packed and unpacked structure**
 
 **Answer:**  
@@ -56,7 +58,8 @@ https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/03.Structure-and-Union
 
 **Answer:**   
 code:
-      
+```systemverilog
+    
       module set_value_enum;    
       //set same value for MONDAY and TUESDAY.  
        enum {MONDAY=2, 
@@ -67,18 +70,18 @@ code:
              SATURDAY, 
              SUNDAY }days;
 
-
+```
 output :       
-
+```systemverilog
       Error: Enum member 'TUESDAY' does not have unique value.
-
+```
 
 
 **9.What is the output if you declare bit as signed and assign value as 11xz11x1 ?**
 
 **Answer:**   
 code:   
-
+```systemverilog
       module data_type_bit;   
         // declare bit signed type 8 bit variable 
         bit signed [7:0] data = 8'b11xz11x1;   
@@ -88,13 +91,13 @@ code:
            $display("Value of bit signed data in decimal = %0d\n",data);
         end
       endmodule: data_type_bit
-
+```
 
 output :   
-
+```systemverilog
       Value of bit signed data in binary = 11001101
       Value of bit signed data in decimal = -51
-
+```
 In the above code, we declared bit as 11xz11x1, here bit is 2 state, so x and z are converted to 0 and it will become 11001101. Since it is signed bit it gives -51 in decimal format. 
 
 
