@@ -17,7 +17,7 @@
 
   
 ### Parameters used in macros     
-```
+```systemverilog
 parameter data = 5; // data will be replaced by value 5 in Elaboration
 `define  DATA data // in pre-compilation `DATA will be replaced with data
 module tb();
@@ -35,8 +35,7 @@ endmodule
 ```   
 In the above code the parameter value of data =5 is used in the macro `DATA    
 ### Macros used in parameters  
-```  
-`define  DATA 25
+```systemverilog
 parameter data = `DATA;
 
 module tb();
@@ -56,10 +55,11 @@ In the above code the macro value of `DATA 25 is used in the parameter data.
 
 
  **Macros(`define) can be used  in command line**
+```systemverilog
  
-`-timescale 1ns/1ns +define+name=20`
-
+-timescale 1ns/1ns +define+name=20
 ```
+```systemverilog
 `define name 10
 
 module hi;
