@@ -104,15 +104,16 @@ The below output, fig -3 shows We can give inputs to macros in the command line 
 **Github lab link**: https://github.com/mbits-mirafra/systemVeilog20Feb/macros_and_parameters/macros/macros_commandline.sv
 **Github lab link**: https://github.com/mbits-mirafra/systemVeilog20Feb/macros_and_parameters/macros/macros_commandline.log
 
-![image](https://github.com/user-attachments/assets/e03b5a90-3498-49fe-84aa-93fb246df907)
-`vlog +define+name=20 -sv macros_commandline.sv` 
-using this command we do the over ride the values of the macro from the command line like 10 to 20. 
-You can see my output below; 20 will be there. 
+![image](https://github.com/user-attachments/assets/e03b5a90-3498-49fe-84aa-93fb246df907)  
+
+`vlog +define+name=20 -sv macros_commandline.sv`   
+using this command we do the override the macro values from the command line like 10 to 20. 
+You can see my output below; 20 will be there.   
 
 ![image](https://github.com/user-attachments/assets/fe7d79c9-f8a9-44c9-9845-9b17709a6327)
  
-fig -4 Output after override from the command line
-
+ 
+                             fig -4 Output - after override from the command line
 
 
 
