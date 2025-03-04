@@ -33,27 +33,48 @@ module tb();
   end 
 endmodule
 ```   
-In the above code the parameter value of data =5 is used in the macro `DATA    
+* **Output Snap**  
+The below output, fig -1 shows The macro DATA is replaced with the text data during preprocessing, and the parameter data is evaluated to 5 during elaboration, The output shows that the macro DATA resolves to the parameter data, which has the value 5. The calculation b = DATA + 2results inb = 7`.  
+ 
+<img width="734" alt="cons_1" src="https://user-images.githubusercontent.com/110443268/190629477-ff70f07c-db95-4387-bdff-2b5ba7589cae.png">
+
+                             fig -1 Output - Parameters used in macros  
+
+**GitHub lab file link**-https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/macros_and_parameters/parameters_used_macros.sv
+
+**GitHub log file link** -https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/macros_and_parameters/parameters_used_macros.log   
+---
 ### Macros used in parameters  
 ```systemverilog
-parameter data = `DATA;
+`define DATA 5  
+
+parameter data = `DATA;  
 
 module tb();
-  int a,b;
+  int a, b; 
+
   initial begin
-    $display("data=%0d",data); // in pre-compilation `DATA will be replaced with 25.
-    $display("DATA=%0d",`DATA); // data will be replaced by value 25 in Elaboration 
-    
-     a = data +5;
-     b= `DATA + 2;
-    
-    $display("a=%0d b=%0d",a,b);
-  end 
-endmodule  
+    $display("data=%0d", data); 
+    $display("DATA=%0d", `DATA); 
+
+    a = data + 5;  
+    b = `DATA + 2; 
+
+    $display("a=%0d b=%0d", a, b); 
+  end
+endmodule 
 ``` 
-In the above code the macro value of `DATA 25 is used in the parameter data.
+* **Output Snap**  
+The below output, fig -2 shows The macro (DATA) is replaced by 5 before compilation like a pre-compilation stage. The parameter (data) is also assigned the value 5, which is resolved during elaboration. The values are printed using $display and arithmetic operations are performed.  
+ 
+![image](https://github.com/user-attachments/assets/59e42af9-36fe-49af-a8d2-f86370df0305)
 
+                             fig -2 Output - macros used Parameters  
 
+**GitHub lab file link**-https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/systemVeilog20Feb/macros_and_parameters/parameters/macros_used_parameters.sv
+
+**GitHub log file link** -https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/systemVeilog20Feb/macros_and_parameters/parameters/macros_used_parameters.log
+---
  **Macros(`define) can be used  in command line**
 ```systemverilog
  
