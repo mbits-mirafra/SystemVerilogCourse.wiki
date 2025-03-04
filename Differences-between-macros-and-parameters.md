@@ -84,16 +84,34 @@ The below output, fig -2 shows The macro (DATA) is replaced by 5 before compilat
 `define name 10
 
 module hi;
-int a;
-initial begin
-  $display("[%0t] a = %0d",$time,a);
-  #1 a = `name;
-  $display("[%0t] a = %0d",$time,a);
-end
+  int a;
+
+  initial begin
+    $display("[%0t] a = %0d", $time, a);
+    #1 a = `name;
+    $display("[%0t] a = %0d", $time, a);
+  end
 endmodule
 ```
-We  can give inputs to macros in command line interface using `-timescale 1ns/1ns +define+name=20` in compile options .
 
+* **Output Snap**  
+The below output, fig -3 shows We can give inputs to macros in the command line interface using `-timescale 1ns/1ns +define+name=20` in the compile options.  
+ 
+![image](https://github.com/user-attachments/assets/eab367b9-c14b-4835-89ac-e2eb5a19e86d)
+
+                             fig -3 Output - macros in command line  
+
+**Github lab link**: https://github.com/mbits-mirafra/systemVeilog20Feb/macros_and_parameters/macros/macros_commandline.sv
+**Github lab link**: https://github.com/mbits-mirafra/systemVeilog20Feb/macros_and_parameters/macros/macros_commandline.log
+
+![image](https://github.com/user-attachments/assets/e03b5a90-3498-49fe-84aa-93fb246df907)
+`vlog +define+name=20 -sv macros_commandline.sv` 
+using this command we do the over ride the values of the macro from the command line like 10 to 20. 
+You can see my output below; 20 will be there. 
+
+![image](https://github.com/user-attachments/assets/fe7d79c9-f8a9-44c9-9845-9b17709a6327)
+ 
+fig -4 Output after override from the command line
 
 
 
