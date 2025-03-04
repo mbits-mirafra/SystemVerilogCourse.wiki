@@ -36,13 +36,12 @@ endmodule
 * **Output Snap**  
 The below output, fig -1 shows The macro DATA is replaced with the text data during preprocessing, and the parameter data is evaluated to 5 during elaboration, The output shows that the macro DATA resolves to the parameter data, which has the value 5. The calculation b = DATA + 2results inb = 7`.  
  
-<img width="734" alt="cons_1" src="https://user-images.githubusercontent.com/110443268/190629477-ff70f07c-db95-4387-bdff-2b5ba7589cae.png">
+![image](https://github.com/user-attachments/assets/0ad4ebd3-2422-487f-bf4d-3722c9bbf234)
 
                              fig -1 Output - Parameters used in macros  
 
-**GitHub lab file link**-https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/macros_and_parameters/parameters_used_macros.sv
-
-**GitHub log file link** -https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/macros_and_parameters/parameters_used_macros.log   
+**GitHub lab file link**-https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/macros/parameters_used_macros/parameters_used_macros.sv  
+**GitHub log file link** -https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/macros/parameters_used_macros/parameters_used_macros.log     
 ---
 ### Macros used in parameters  
 ```systemverilog
