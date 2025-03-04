@@ -163,6 +163,12 @@
   * [Mailbox](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/19.Interprocess-Communication#3-mailbox) 
 
 * [20.Misc Constructs](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs) 
+  * [Program Block](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#1program-block)
+  * [Dynamic Casting](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#2dynamic-casting)
+  * [File Handling](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#3file-handling)
+  * [Packages](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#4packages)
+  * [Scope Resolution Operator](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#5scope-resolution-operator)
+  * [Command-Line inputs](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#6command-line-inputs)
 
 * [Differences between macros and parameters](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Differences-between-macros-and-parameters)
 
