@@ -166,7 +166,7 @@
   * [Program Block](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#1program-block)
   * [Dynamic Casting](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#2dynamic-casting)
   * [File Handling](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#3file-handling)
-  * [Packages](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#4packages)
+  * [Packages](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#4-packages)
   * [Scope Resolution Operator](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#5scope-resolution-operator)
   * [Command-Line inputs](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#6command-line-inputs)
 
