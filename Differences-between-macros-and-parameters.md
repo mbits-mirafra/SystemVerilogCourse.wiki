@@ -40,8 +40,8 @@ The below output, fig -1 shows The macro DATA is replaced with the text data dur
 
                              fig -1 Output - Parameters used in macros  
 
-**Github lab link**: https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/macros/parameters_used_macros/parameters_used_macros.sv  
-**Github lab link**: https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/macros/parameters_used_macros/parameters_used_macros.log
+**Github lab link**: https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/macros_and_parameters/macros/parameters_used_macros/parameters_used_macros.sv  
+**Github lab link**: https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/macros_and_parameters/macros/parameters_used_macros/parameters_used_macros.log
       
 ---
 ### Macros used in parameters  
@@ -71,8 +71,8 @@ The below output, fig -2 shows The macro (DATA) is replaced by 5 before compilat
 
                              fig -2 Output - macros used Parameters  
 
-**Github lab link**: https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/parameters/macros_used_parameters.sv  
-**Github lab link**: https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/parameters/macros_used_parameters.log  
+**Github lab link**: https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/macros_and_parameters/parameters/macros_used_parameters/macros_used_parameters.sv   
+**Github lab link**: https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/macros_and_parameters/parameters/macros_used_parameters/macros_used_parameters.log 
 
 ---
  **Macros(`define) can be used  in command line**
@@ -101,8 +101,8 @@ The below output, fig -3 shows We can give inputs to macros in the command line 
 
                              fig -3 Output - macros in command line  
 
-**Github lab link**: https://github.com/mbits-mirafra/systemVeilog20Feb/macros_and_parameters/macros/macros_commandline.sv
-**Github lab link**: https://github.com/mbits-mirafra/systemVeilog20Feb/macros_and_parameters/macros/macros_commandline.log
+**Github lab link**: https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/macros_and_parameters/macros/macros_commandline/macros_commandline.sv  
+**Github lab link**: https:https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/macros_and_parameters/macros/macros_commandline/macros_commandline.log
 
 ![image](https://github.com/user-attachments/assets/e03b5a90-3498-49fe-84aa-93fb246df907)  
 
