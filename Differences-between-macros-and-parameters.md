@@ -40,8 +40,9 @@ The below output, fig -1 shows The macro DATA is replaced with the text data dur
 
                              fig -1 Output - Parameters used in macros  
 
-**GitHub lab file link**-https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/macros/parameters_used_macros/parameters_used_macros.sv  
-**GitHub log file link** -https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/macros/parameters_used_macros/parameters_used_macros.log     
+**Github lab link**: https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/macros/parameters_used_macros/parameters_used_macros.sv  
+**Github lab link**: https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/macros/parameters_used_macros/parameters_used_macros.log
+      
 ---
 ### Macros used in parameters  
 ```systemverilog
@@ -70,9 +71,9 @@ The below output, fig -2 shows The macro (DATA) is replaced by 5 before compilat
 
                              fig -2 Output - macros used Parameters  
 
-**GitHub lab file link**-https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/systemVeilog20Feb/macros_and_parameters/parameters/macros_used_parameters.sv
+**Github lab link**: https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/parameters/macros_used_parameters.sv
+**Github lab link**: https://github.com/mbits-mirafra/SystemVeilog20Feb/macros_and_parameters/parameters/macros_used_parameters.log
 
-**GitHub log file link** -https://github.com/mbits-mirafra/SystemVerilogCourse/blob/production/systemVeilog20Feb/macros_and_parameters/parameters/macros_used_parameters.log
 ---
  **Macros(`define) can be used  in command line**
 ```systemverilog
