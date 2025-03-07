@@ -2,12 +2,12 @@
 
 sr. no. | **Interview question and answers**         |
 |:--|:---------------------- |
-|1.|[]() |
-|2.|[]() |   
-|3.|[]() |
-|4.|[]() |   
-|5.|[]() |
-|6.|[]() |
+|1.|[Macros and Parameters](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#1differences-between-macros-and-parameters) |
+|2.|[Data Type Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#2-data-type-interview-questions) |   
+|3.|[Choosing an array Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#3-choosing-an-array-interview-questions-and-answers) |
+|4.|[Control flow Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#4-control-flow-interview-questions-and-answers) |   
+|5.|[Processes Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#5-processes-interview-questions-and-answers) |
+|6.|[Interface Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#6-interface-interview-questions-and-answers) |
 
 
 # 1.Differences between macros and parameters
