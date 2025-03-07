@@ -21,4 +21,4 @@ Welcome to the SystemVerilogCourse wiki!
 |17.|[Assertion](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/18.Assertion)|
 |18.|[Interprocess Communication](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/19.Interprocess-Communication)|
 |19.|[Misc Constructs](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs)|
-|20.|[Differences between macros and parameters](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Differences-between-macros-and-parameters)|
+|20.|[Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#interview-question-and-answers-cheat-sheet)|
