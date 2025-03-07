@@ -883,7 +883,7 @@ Answer :
  
 ---
 
-# 6. Processes Interview Questions and answers  
+# 5. Processes Interview Questions and answers  
    
 **1.Difference between fork_join,fork_join_any and fork_join_none ?**
 |   **fork_join**  |          **fork_join_any**                         |                    **fok_join_none**                |                    
@@ -957,7 +957,7 @@ In the above example we can see that delays are different for event ,wait and @.
 
 --- 
 
-# 7. Interface Interview Questions and answers  
+# 6. Interface Interview Questions and answers  
   
 **1. How does the clocking block handles synchronous reset?**
 
