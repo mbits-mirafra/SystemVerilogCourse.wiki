@@ -170,14 +170,10 @@
   * [Scope Resolution Operator](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#5scope-resolution-operator)
   * [Command-Line inputs](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#6command-line-inputs)
 
-* [Differences between macros and parameters](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Differences-between-macros-and-parameters)
-
-* [Data type Interview questions](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Data-type-Interview-questions)
-
-* [Choosing an arrays](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Choosing-an-array)
-
-* [Control Flow Interview questions](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Control-Flow-Interview-questions)
-
-* [Processes Interview Questions](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Processes-InterviewQuestions)
-
-* [Interface Interview Questions](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interface-Interview-Questions)
+[20.Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#interview-question-and-answers-cheat-sheet) 
+  * [Macros and Parameters](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#1differences-between-macros-and-parameters)
+  * [Data Type Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#2-data-type-interview-questions)
+  * [Choosing an array Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#3-choosing-an-array-interview-questions-and-answers)
+  * [Control flow Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#4-control-flow-interview-questions-and-answers)
+  * [Processes Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#5-processes-interview-questions-and-answers)
+  * [Interface Interview QA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/Interview-question-and-answers#6-interface-interview-questions-and-answers)
