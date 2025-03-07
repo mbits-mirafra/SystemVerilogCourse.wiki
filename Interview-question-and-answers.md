@@ -10,7 +10,7 @@ sr. no. | **Interview question and answers**         |
 |6.|[]() |
 
 
-# Differences between macros and parameters
+# 1.Differences between macros and parameters
 |**Macros**|**Parameters**|
 |------|----|
 |macros are replaceable|parameters are like variables |
@@ -129,7 +129,7 @@ You can see my output below; 20 will be there.
 
 --- 
 
-# Data type Interview questions   
+# 2. Data type Interview questions   
 
 ****1.Is there any difference between reg and logic in SystemVerilog?****
 
@@ -262,7 +262,7 @@ In the above code, we declared byte as 11101001. Since it is unsigned byte it gi
 
 --- 
 
-# Choosing an array Interview questions and answers  
+# 3. Choosing an array Interview questions and answers  
 
   
 ## Fixed Arrays/Static Arrays:
@@ -624,7 +624,7 @@ OUTPUT:
 ```
 ---
    
-# Control Flow Interview questions and answers  
+# 4. Control Flow Interview questions and answers  
 
  
 **1. How to call the task inside a function? giving example with code.**
@@ -883,7 +883,7 @@ Answer :
  
 ---
 
-# Processes Interview Questions and answers  
+# 6. Processes Interview Questions and answers  
    
 **1.Difference between fork_join,fork_join_any and fork_join_none ?**
 |   **fork_join**  |          **fork_join_any**                         |                    **fok_join_none**                |                    
@@ -957,7 +957,7 @@ In the above example we can see that delays are different for event ,wait and @.
 
 --- 
 
-# Interface Interview Questions and answers  
+# 7. Interface Interview Questions and answers  
   
 **1. How does the clocking block handles synchronous reset?**
 
