@@ -144,9 +144,9 @@
   * [Encapsulation](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/15.Classes-and-oops#encapsulation)
   * [Abstraction](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/15.Classes-and-oops#abstractvirtual-class)
 
-* [17.Functional Coverage](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/17.Functional-Coverage)
+* [16.Functional Coverage](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/17.Functional-Coverage)
 
-* [18.Assertion](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/18.Assertion)
+* [17.Assertion](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/18.Assertion)
   * [Immediate assertion](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/18.Assertion#immediate-assertion) 
   * [Concurrent assertion](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/18.Assertion#concurrent-assertion) 
   * [SVA Building Blocks](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/18.Assertion#sva-building-block) 
@@ -157,12 +157,12 @@
   * [Disable iff & Ended](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/18.Assertion#disable-iff) 
   * [Variable delay in SVA](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/18.Assertion#variable-delay-in-sequence) 
 
-* [19.Interprocess Communication](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/19.Interprocess-Communication)
+* [18.Interprocess Communication](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/19.Interprocess-Communication)
   * [Events](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/19.Interprocess-Communication#1-events) 
   * [Semaphores](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/19.Interprocess-Communication#2-semaphores) 
   * [Mailbox](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/19.Interprocess-Communication#3-mailbox) 
 
-* [20.Misc Constructs](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs) 
+* [19.Misc Constructs](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs) 
   * [Program Block](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#1program-block)
   * [Dynamic Casting](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#2dynamic-casting)
   * [File Handling](https://github.com/mbits-mirafra/SystemVerilogCourse/wiki/20.Misc-Constructs#3file-handling)
